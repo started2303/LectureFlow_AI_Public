@@ -1,0 +1,2 @@
+# Optional desktop shell; installs only in the project virtual environment.
+pywebview>=6,<7

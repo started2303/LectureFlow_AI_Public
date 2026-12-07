@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<title>Workspace — LectureFlow AI</title>
+<link rel="stylesheet" href="/static/styles.css?v=15">
+<link rel="stylesheet" href="/static/product.css?v=16.3.5">
+<link rel="stylesheet" href="/static/motion.css?v=16.3.4">
+<link rel="stylesheet" href="/static/approved-design.css?v=17.0.2">
+<script src="/static/i18n.js?v=17.0.1" defer></script>
+<script src="/static/app.js?v=17.0.1" defer></script>
+<script src="/static/workspace.js?v=16.3.5" defer></script>
+<script src="/static/motion.js?v=15" defer></script>
+</head>
+<body class="app-shell">
+<a href="#workspace-main" class="skip-link" data-i18n="skip">Мазмұнға өту</a><aside class="app-sidebar"><a class="wordmark" href="/"><span class="logo-symbol">↗</span><span>LectureFlow AI</span></a><p class="sidebar-caption" data-i18n="workspace.label">ОҚУ КЕҢІСТІГІ</p>
+<nav class="app-nav"><a href="#analysis" data-view="analysis" class="active" data-i18n-aria="nav.analysis"><span aria-hidden="true">▷</span><span data-i18n="nav.analysis">Жұмыс кеңістігі</span></a><a href="#projects" data-view="projects" data-i18n-aria="nav.projects"><span aria-hidden="true">▦</span><span data-i18n="nav.projects">Менің жобаларым</span></a><a href="#settings" data-view="settings" data-i18n-aria="nav.settings"><span aria-hidden="true">⚙</span><span data-i18n="nav.settings">Баптаулар</span></a></nav><div class="sidebar-bottom">
+<div class="local-badge">
+<span class="signal-dot"></span><span data-i18n="local.processing">Жергілікті өңдеу</span>
+</div>
+<p data-i18n="sidebar.privacy">Дәрісіңіз осы компьютерде сақталады.</p>
+<a href="/" class="sidebar-home" data-i18n="back.home">← Басты бет</a><span class="version">LECTUREFLOW / LOCAL</span>
+</div></aside><div class="app-body">
+<header class="workspace-header"><span class="workspace-breadcrumb"><span data-i18n="workspace.label">ОҚУ КЕҢІСТІГІ</span><span>/</span><strong id="view-title" data-i18n="nav.analysis">Жұмыс кеңістігі</strong></span><div class="header-end">
+<span id="connection" class="connection" role="status" data-i18n="checking">Жүйе тексерілуде</span><button type="button" id="copy-project-link" class="button secondary compact" hidden data-i18n="project.copy">Сілтемені көшіру</button><select class="ui-language" aria-label="Interface language" data-i18n-aria="language"><option value="kk">ҚАЗ</option>
+<option value="ru">РУС</option>
+<option value="en">ENG</option></select><button id="new-video" class="button dark compact" hidden data-i18n="new.video">＋ Жаңа бейне</button>
+</div></header><main id="workspace-main" tabindex="-1"><section id="analysis-view" class="workspace-view"><div class="workspace-intro"><div>
+
+<h1 data-i18n="analysis.title">Жұмыс кеңістігі</h1>
+<p data-i18n="analysis.description">Дәріс видеосын жүктеңіз. Транскрипция, конспект және презентация осы жерде пайда болады.</p>
+</div></div>
+<div class="workspace"><div class="processing-column">
+<details id="source-panel" class="source-panel" open><summary data-i18n="source.design">Бейне және безендіру</summary><aside class="panel upload-panel" id="upload-panel"><div class="section-top">
+<h2>Дәрісті қосу</h2>
+<span class="step-label">01</span>
+</div>
+<form id="upload-form">
+<label id="drop" class="drop" for="file"><span class="upload-icon" aria-hidden="true"><svg viewbox="0 0 24 24"><path d="M12 16V4m-4 4 4-4 4 4M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"></path></svg></span><strong id="file-label">Бейнені таңдаңыз</strong><span id="upload-caption">немесе осында сүйреп әкеліңіз</span><small id="limits">MP4 · MOV · WEBM</small><input type="file" id="file" accept=".mp4,.mov,.webm" required></label>
+<details class="video-preview" hidden><summary data-i18n="video.preview">Video preview</summary><video id="video" controls preload="metadata" hidden></video><p id="file-metadata" class="file-metadata" hidden></p>
+</details>
+<details class="advanced"><summary data-i18n="nav.settings">Баптаулар</summary>
+<div class="verification-choice"><label for="verification-mode" data-i18n="verification.label">Тексеру деңгейі</label>
+<select id="verification-mode" aria-describedby="verification-help"><option value="automatic" selected data-i18n="verification.automatic">Автоматты өңдеу</option><option value="quick_draft" data-i18n="verification.quick">Жылдам жоба</option><option value="full" data-i18n="verification.advanced">Толық тексеру · кеңейтілген</option></select>
+<p id="verification-help" data-i18n="verification.help">Ғылыми тексеру автоматты түрде орындалады; шешілмеген деректер тек DRAFT болып қалады.</p></div><div class="options"><label><span>Слайд тілі</span><select id="presentation-language"><option value="kk">Қазақша</option>
+<option value="ru">Русский</option>
+<option value="en">English</option>
+<option value="source" selected>Бастапқы тіл</option></select></label></div>
+<label class="theme-label"><span>Дизайн үлгісі</span><select id="template"><option value="auto" selected data-i18n="automatic">Automatic</option>
+<option value="academic">Academic</option>
+<option value="scientific">Modern Scientific</option>
+<option value="premium">Premium Minimal</option>
+<option value="dark">Dark Research</option><option value="mathematical">Mathematical Lecture</option><option value="technology">Technology &amp; AI</option><option value="swiss">Swiss Typography</option><option value="university">University Classic</option></select></label>
+<label><span>Сөйлеу тілі</span><select id="speech-language"><option value="auto">Автоматты</option>
+<option value="kk">Қазақша</option>
+<option value="ru">Русский</option>
+<option value="en">English</option></select></label><fieldset class="mode-field">
+<legend data-i18n="mode">Өңдеу режимі</legend>
+
+<label><input type="radio" name="mode" value="standard"><span data-i18n="mode.standard">Стандартты</span></label><label><input type="radio" name="mode" value="academic" checked><span data-i18n="mode.academic">Академиялық</span></label><p data-i18n="mode.help">Академиялық режим тексерілген қосымша материалдарды қосады.</p>
+</fieldset>
+<label class="hint-label"><span>Дәрістегі терминдер</span><input id="asr-hint" maxlength="500" placeholder="Матрица, жол, баған…"><small>Тақырыпқа қатысты сөздер, міндетті емес.</small></label><p id="health" class="muted" role="status"></p>
+<p id="device" class="muted"></p>
+<a href="#settings" data-view="settings" data-i18n-aria="nav.settings"><span aria-hidden="true">⚙</span><span data-i18n="nav.settings">Баптаулар</span></a></details>
+<button type="submit" id="start" data-i18n="create" class="primary full button blue">Презентация жасау <span aria-hidden="true">↗</span></button>
+</form>
+<p class="privacy" data-i18n="Файлыңыз осы компьютерде өңделеді."><span aria-hidden="true">◈</span> Файлыңыз осы компьютерде өңделеді.</p></aside></details>
+
+<section id="progress-panel" class="panel progress-panel" data-state="idle" hidden aria-busy="false"><div class="progress-heading">
+<span id="progress-icon" aria-hidden="true"></span><div>
+<h2 id="status" role="status" aria-live="polite">Өңдеу барысы</h2>
+<p id="elapsed" class="muted"></p>
+<p id="job-mode" class="muted"></p>
+</div>
+<ol id="workflow" class="workflow" aria-label="Workflow"><li data-step="upload" data-i18n="workflow.upload">Жүктеу</li><li data-step="transcript" data-i18n="workflow.transcript">Транскрипция</li><li data-step="notes" data-i18n="workflow.notes">Конспект</li><li data-step="quality" data-i18n="workflow.quality">Тексеру</li><li data-step="presentation" data-i18n="workflow.presentation">Презентация</li><li data-step="download" data-i18n="workflow.download">Жүктеп алу</li></ol>
+<span id="stage-count" class="step-label" hidden="hidden"></span>
+</div>
+<details class="pipeline-details"><summary data-i18n="progress.details">Processing details</summary><ol id="stages" aria-label="Өңдеу кезеңдері">
+<li data-stage="queued">Кезек</li>
+<li data-stage="validation">Тексеру</li>
+<li data-stage="audio">Дыбыс</li>
+<li data-stage="transcription">Тану</li>
+<li data-stage="cleaning">Мәтін</li>
+<li data-stage="concepts">Ұғымдар</li>
+<li data-stage="quality">Сапа</li>
+<li data-stage="pptx">PPTX</li>
+</ol></details><p id="warning" class="notice" hidden></p></section>
+<section id="error" class="error-card" role="alert" hidden><h2 id="error-title">Өңдеу тоқтады</h2>
+<p id="error-text"></p>
+<div class="actions">
+<button id="retry-job" class="primary small button blue" hidden>Қайта көру</button><button id="refresh-job" class="secondary small button secondary" hidden>Күйін тексеру</button><button id="view-text-error" class="secondary small button secondary" hidden>Мәтінді ашу</button>
+</div>
+<details id="error-details" hidden><summary>Техникалық мәлімет</summary><p id="error-detail"></p></details></section>
+</div><div class="work-area"><section id="results" class="panel results-panel">
+<h2 class="results-heading" data-i18n="home.workspace.result">Нәтиже</h2>
+<nav class="result-tabs" role="tablist" aria-label="Result sections" data-i18n-aria="result.sections"><button type="button" id="tab-transcript" role="tab" aria-controls="transcript-pane" data-tab="transcript-pane" data-i18n="home.transcript" tabindex="0">Транскрипция</button><button type="button" id="tab-notes" role="tab" aria-controls="notes-pane" data-tab="notes-pane" data-i18n="tab.notes" tabindex="0">Конспект</button><button type="button" id="tab-presentation" role="tab" aria-controls="presentation-pane" data-tab="presentation-pane" tabindex="0">Презентация</button><details class="additional-results" hidden="hidden"><summary data-i18n="results.more">More materials</summary><button type="button" role="tab" id="tab-quiz" aria-controls="quiz-pane" aria-selected="false" data-tab="quiz-pane" data-i18n="tab.quiz" hidden="hidden">Тест</button><button type="button" role="tab" id="tab-concepts" aria-controls="concepts-pane" aria-selected="false" data-tab="concepts-pane" hidden="hidden">Негізгі ұғымдар</button></details></nav>
+<p id="empty-state" class="results-empty" role="status" data-i18n="empty.description">Транскрипция, презентация және оқу материалдары осы жерде пайда болады.</p>
+<section id="transcript-pane" role="tabpanel" hidden aria-labelledby="tab-transcript" class="result-section"><div class="section-top">
+<h2>Дәріс мәтіні</h2>
+<details class="download-menu"><summary>Мәтінді жүктеу ↓</summary><div class="links">
+<a id="txt">TXT</a><a id="srt">SRT</a><a id="raw-download">Бастапқы JSON</a>
+</div></details>
+</div>
+<div class="transcript-tools">
+<button type="button" id="copy-transcript" class="button secondary compact" data-i18n="transcript.copy">Мәтінді көшіру</button><span id="copy-status" role="status" aria-live="polite"></span>
+<div class="transcript-switch">
+<button type="button" id="show-clean" aria-pressed="true">Түзетілген</button><button type="button" id="show-raw" aria-pressed="false">Бастапқы</button>
+</div>
+<input type="search" id="search" placeholder="Мәтіннен іздеу" aria-label="Мәтіннен іздеу">
+</div>
+<p id="transcript-caption" class="muted"></p>
+<div id="transcript"></div>
+<details class="transcript-diagnostics"><summary data-i18n="progress.details">Processing details</summary>
+<section id="asr-review" hidden aria-label="ASR audio review"></section></details>
+<div class="actions transcript-actions">
+<button id="save-transcript" class="secondary small button secondary">Мәтінді сақтау</button><button id="regenerate" class="primary small button blue">Слайдтарды қайта жасау ↗</button>
+</div></section>
+<section id="notes-pane" role="tabpanel" hidden aria-labelledby="tab-notes" class="result-section"><div class="section-top">
+<h2 data-i18n="tab.notes">Конспект</h2>
+<a id="notes-download" class="button dark compact" hidden="" data-i18n="download.docx">DOCX жүктеу ↓</a>
+</div>
+<div id="notes-content" class="study-content"></div></section><section id="presentation-pane" role="tabpanel" hidden aria-labelledby="tab-presentation" class="result-section"><div id="quality-message" class="quiet-empty" hidden></div>
+<div id="draft-box" class="notice draft-notice" role="note" hidden><strong data-i18n="draft.title">Тексерілмеген жоба</strong> <span data-i18n="draft.message">Слайдтар тексеруден өтті, бірақ конспект әлі тексерілмеген. Бұл ресми экспорт емес.</span><a id="draft-count" href="#draft-places" hidden></a><span class="draft-actions"><a id="draft-pptx" class="button secondary compact" href="#" data-i18n="draft.pptx">PPTX жоба (тексерілмеген) ↓</a> <a id="draft-pdf" class="button secondary compact" href="#" hidden data-i18n="draft.pdf">PDF жоба (тексерілмеген) ↓</a> <a id="draft-places-link" href="#draft-places" hidden data-i18n="draft.places">Тізімді ашу</a></span><ol id="draft-places" class="draft-places" hidden></ol></div>
+<p id="verification-pending" class="notice" hidden data-i18n="verification.pending">Толық тексеру әлі орындалған жоқ.</p><button type="button" id="verify-draft" class="button secondary compact" hidden data-i18n="verification.full">Толық тексеру</button>
+<div id="draft-preview" class="draft-preview" hidden><div class="draft-preview-controls"><button type="button" id="draft-previous" data-i18n="draft.previous">Алдыңғы</button><span id="draft-slide-count" role="status"></span><button type="button" id="draft-next" data-i18n="draft.next">Келесі</button></div><img id="draft-slide-image" alt=""><div id="draft-thumbnails" class="draft-thumbnails"></div></div>
+<p id="export-issues" class="notice" role="status" hidden></p>
+<p id="export-status" class="muted" role="status" hidden></p>
+<div id="summary" hidden>
+<div class="section-top">
+<h2 id="lecture-title"></h2>
+<a id="pptx" class="button blue compact" href="#" hidden>PPTX жүктеу ↓</a><a id="pdf" class="button secondary compact" href="#" hidden data-i18n="download.pdf">PDF ↓</a><a id="result-notes" href="#" hidden="hidden" class="button secondary compact" data-i18n="notes.download">Download notes</a>
+</div>
+<p id="stale" class="notice" hidden>Мәтін өзгертілді. Слайдтарды қайта жасаңыз.</p>
+<div id="slide-nav"></div>
+<div id="slide-editor"></div>
+<p id="editor-status" class="editor-status" role="status" aria-live="polite" hidden></p>
+<div class="section-top editor-actions">
+<button id="save-slides" class="secondary small button secondary">Слайдтарды сақтау</button><details class="model-details"><summary>Нәтиже туралы</summary><p id="model-info" class="muted"></p>
+<div id="profiling"></div>
+<p id="keywords" class="muted"></p></details>
+</div>
+</div></section>
+<div id="concepts-pane" role="tabpanel" aria-labelledby="tab-concepts" hidden>
+<div class="section-top"><h2>Негізгі ұғымдар</h2></div>
+<div id="concepts"></div>
+</div>
+<div id="quiz-pane" role="tabpanel" aria-labelledby="tab-quiz" hidden="">
+<div class="section-top"><h2 data-i18n="tab.quiz">Тест</h2></div>
+<div id="quiz-content" class="study-content"></div>
+</div></section>
+</div>
+</div></section><section id="projects-view" class="workspace-view" hidden><div class="workspace-intro">
+<div>
+<p class="eyebrow" data-i18n="projects.eyebrow">ДӘРІСТЕР КІТАПХАНАСЫ</p>
+<h1 data-i18n="nav.projects">Менің жобаларым</h1>
+<p data-i18n="projects.description">Сақталған нәтижелерге оралыңыз. Өңдеу кезегін осы жерден бақылаңыз.</p>
+</div>
+<a href="/workspace?new=1" class="button dark" data-i18n="new.analysis">Жаңа талдау ↗</a>
+</div>
+<div id="project-counts" class="project-counts"></div>
+<div class="project-toolbar">
+<input type="search" id="project-search" data-i18n-placeholder="projects.search" placeholder="Жобаны іздеу" aria-label="Search projects"><select id="project-filter" aria-label="Project status"><option value="" data-i18n="all.projects">Барлық жобалар</option>
+<option value="completed" data-i18n="status.completed">Дайын</option>
+<option value="running" data-i18n="status.running">Өңделуде</option>
+<option value="queued" data-i18n="status.queued">Кезекте</option>
+<option value="needs_review" data-i18n="status.needs_review">Тексеру қажет</option>
+<option value="draft" data-i18n="status.draft">Жоба (тексерілмеген)</option>
+<option value="failed" data-i18n="status.failed">Қате</option>
+<option value="cancelling" data-i18n="status.cancelling">Тоқтатылып жатыр</option>
+<option value="cancelled" data-i18n="status.cancelled">Тоқтатылды</option>
+<option value="interrupted" data-i18n="status.interrupted">Үзілді</option></select><button id="projects-refresh" class="button secondary compact" data-i18n="refresh">Жаңарту</button>
+</div>
+<div id="projects-list" aria-live="polite"></div>
+<button id="projects-more" class="button secondary" hidden data-i18n="load.more">Көбірек көрсету</button></section><section id="settings-view" class="workspace-view" hidden><div class="workspace-intro"><div>
+<p class="eyebrow" data-i18n="settings.eyebrow">ЖЕКЕ БАПТАУЛАР</p>
+<h1 data-i18n="nav.settings">Баптаулар</h1>
+<p data-i18n="settings.description">Келесі талдаулар үшін әдепкі параметрлер. Модельдер мен жүйе баптаулары өзгермейді.</p>
+</div></div>
+<form id="preferences-form" class="panel preferences">
+<label><span data-i18n="language">Интерфейс тілі</span><select id="preferred-language" class="ui-language" data-i18n-aria="language"><option value="kk">Қазақша</option>
+<option value="ru">Русский</option>
+<option value="en">English</option></select></label><label><span data-i18n="speech.language">Сөйлеу тілі</span><select id="preferred-speech"><option value="auto" data-i18n="automatic">Автоматты</option>
+<option value="kk">Қазақша</option>
+<option value="ru">Русский</option>
+<option value="en">English</option></select></label><label><span data-i18n="slide.language">Слайд тілі</span><select id="preferred-output"><option value="kk">Қазақша</option>
+<option value="ru">Русский</option>
+<option value="en">English</option>
+<option value="source" data-i18n="source.language">Бастапқы тіл</option></select></label><label><span data-i18n="theme">Дизайн үлгісі</span><select id="preferred-theme"><option value="auto" selected data-i18n="automatic">Automatic</option>
+<option value="academic">Academic</option>
+<option value="scientific">Modern Scientific</option>
+<option value="premium">Premium Minimal</option>
+<option value="dark">Dark Research</option><option value="mathematical">Mathematical Lecture</option><option value="technology">Technology &amp; AI</option><option value="swiss">Swiss Typography</option><option value="university">University Classic</option></select></label><button type="submit" class="button blue" data-i18n="save.preferences">Баптауларды сақтау</button><p id="preferences-status" role="status"></p>
+</form></section></main><footer class="workspace-footer"><span>LECTUREFLOW AI / LOCAL</span><span data-i18n="footer.local">Жергілікті оқу кеңістігі</span><a href="/" data-i18n="nav.about">Жоба туралы</a></footer>
+</div>
+</body>
+</html>

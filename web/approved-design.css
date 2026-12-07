@@ -1,0 +1,167 @@
+/* Approved warm cream / graphite UI. Loaded after the legacy product and motion styles. */
+:root {
+  --paper:#F8F5F0;
+  --white:#FFFDFC;
+  --ink:#292A2C;
+  --muted:#6E6862;
+  --line:#DEDAD3;
+  --accent:#292A2C;
+  --blue:#292A2C;
+  --accent-soft:#E9E5DF;
+  font-family:Inter,"Segoe UI",Arial,sans-serif;
+}
+html { scroll-behavior:smooth }
+body.approved-landing,body.app-shell { background:var(--paper);color:var(--ink) }
+.approved-landing .site-header {
+  position:relative;z-index:5;max-width:1500px;min-height:74px;margin:14px auto 0;
+  padding:0 clamp(20px,3vw,48px);border:1px solid #ffffffa8;border-radius:18px;
+  background:#fffdface;box-shadow:0 6px 24px #292a2c09;
+}
+.approved-landing .wordmark,.app-shell .wordmark {font-family:Inter,"Segoe UI",Arial,sans-serif;text-transform:none;font-size:16px;font-weight:750;letter-spacing:-.05em}
+.approved-landing .logo-symbol,.app-shell .logo-symbol {border-radius:3px}
+.approved-landing .site-nav a {font-size:12px;letter-spacing:0;font-weight:600}
+.approved-landing .button.dark,.app-shell .button.dark,.app-shell .primary {background:var(--ink);color:white;border-radius:11px;box-shadow:none}
+.approved-landing .button.light {background:#fffdfce6;border:1px solid #ffffffc9;border-radius:11px;color:var(--ink)}
+.approved-landing .button:hover,.app-shell .button:hover {transform:translateY(-2px)}
+.approved-landing .hero {position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;min-height:min(630px,75vw);margin-top:-88px;padding:115px 0 90px;max-width:none}
+.approved-landing .hero::before {content:none}
+.approved-landing .hero-photo {position:absolute;z-index:-2;inset:0;background-image:linear-gradient(90deg,#F8F5F0 0%,#F8F5F0f2 27%,#F8F5F0a3 45%,#F8F5F000 69%),url('/static/campus-hero.webp');background-size:cover;background-position:center center}
+.approved-landing .hero-waves {position:absolute;z-index:-1;pointer-events:none;left:-2%;right:-2%;bottom:-59px;height:173px;opacity:.95;background:radial-gradient(ellipse 70% 85% at 16% 105%,#F8F5F0 68%,transparent 69%),radial-gradient(ellipse 70% 95% at 75% 130%,#FFFDFCac 63%,transparent 64%)}
+.approved-landing .hero-content {width:100%;max-width:1500px}
+.approved-landing .hero-copy {max-width:700px;padding:35px 0 0}
+.approved-landing .hero-kicker {display:inline-flex;align-items:center;min-height:28px;padding:6px 13px;margin:0 0 22px;border-radius:999px;background:#ece9e5c9;color:#292a2c;font-size:11px;line-height:1.1;font-weight:650;letter-spacing:.02em}
+.approved-landing .hero h1 {font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:clamp(44px,4.2vw,64px);font-weight:760;letter-spacing:-.055em;line-height:1.06;max-width:700px;margin:0 0 18px;color:var(--ink)}
+.approved-landing .hero h1 span {display:block}
+.approved-landing .hero-description {font-size:16px;line-height:1.55;max-width:465px;margin:0 0 24px;color:#4c4d4f}
+.approved-landing .hero-actions {gap:12px}
+.approved-landing .hero-actions .button {min-height:49px;padding:13px 24px;font-size:13px;font-weight:650;gap:10px}
+.approved-landing .section-shell {max-width:1500px}
+.approved-landing .section-heading {display:block;text-align:center;margin:0 0 36px}
+.approved-landing .section-heading h2,.approved-landing .saved-demo h2,.approved-landing .closing-section h2 {font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:clamp(28px,3vw,40px);font-weight:730;letter-spacing:-.045em;line-height:1.15;color:var(--ink)}
+.approved-landing .process-section {padding-top:58px;padding-bottom:64px;border:0}
+.approved-landing .process-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:25px;margin:0;list-style:none}
+.approved-landing .process-grid li {position:relative;padding:0 12px;text-align:center;border:0}
+.approved-landing .process-grid li:not(:last-child)::after {content:'→';position:absolute;right:-25px;top:18px;color:#8c8681;font-size:21px}
+.approved-landing .process-icon {display:grid;place-items:center;width:54px;height:54px;margin:0 auto 15px;border-radius:15px;background:#EDE8E3;color:var(--ink);font-size:26px;font-weight:500;line-height:1}
+.approved-landing .process-grid h3 {font-size:14px;letter-spacing:-.02em;margin:0 0 7px}
+.approved-landing .process-grid p {font-size:12px;line-height:1.5;max-width:200px;margin:0 auto;color:var(--muted)}
+.approved-landing .features-section {display:grid;grid-template-columns:230px 1fr;gap:25px;align-items:start;padding-top:45px;padding-bottom:82px}
+.approved-landing .features-section .section-heading {text-align:left;margin:24px 0 0}
+.approved-landing .feature-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;border:0}
+.approved-landing .feature {min-height:190px;padding:24px 21px;border:1px solid #f0ebe6;border-radius:16px;background:var(--white);box-shadow:0 10px 30px #292a2c0a}
+.approved-landing .feature-icon {font-size:22px;font-weight:650;color:var(--ink)}
+.approved-landing .feature h3 {font-size:15px;letter-spacing:-.02em;margin:19px 0 7px}
+.approved-landing .feature p {font-size:12px;line-height:1.55;color:var(--muted)}
+.approved-landing .saved-demo {display:grid;grid-template-columns:.75fr 1.25fr;gap:5%;align-items:center;padding-top:65px;padding-bottom:65px;border-top:1px solid var(--line)}
+.approved-landing .saved-demo h2 {margin:0 0 12px}
+.approved-landing .saved-demo p:not(.hero-kicker) {font-size:14px;line-height:1.6;color:var(--muted)}
+.approved-landing .saved-demo strong {display:block;margin-top:18px;font-size:11px;letter-spacing:.05em}
+.approved-landing .saved-demo figure {margin:0}
+.approved-landing .saved-demo img {width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
+.approved-landing .saved-demo figcaption {display:flex;align-items:center;justify-content:center;gap:15px;margin-top:13px}
+.approved-landing .saved-demo button {width:40px;height:40px;border:1px solid var(--line);background:var(--white);border-radius:50%}
+.approved-landing .closing-section {position:relative;min-height:270px;margin:15px auto 45px;padding-top:45px;padding-bottom:45px;border-radius:20px;overflow:hidden;background:linear-gradient(90deg,#F5F0EA 0%,#F5F0EAF2 41%,#F5F0EA00 78%),url('/static/campus-hero.webp') center 58% / cover}
+.approved-landing .closing-section>div {position:relative;max-width:560px}
+.approved-landing .closing-section h2 {max-width:520px;margin:0 0 12px}
+.approved-landing .closing-section p {max-width:430px;color:#4c4d4f;font-size:14px;line-height:1.55;margin-bottom:18px}
+.approved-landing .site-footer {max-width:1500px;padding-top:23px;padding-bottom:35px;font-size:11px}
+/* The workspace retains all existing controls and job state handlers. */
+.app-shell .app-sidebar {width:215px;padding:26px 18px;background:#fffdface;border-right:1px solid var(--line)}
+.app-shell .app-body {margin-left:215px}
+.app-shell .app-nav a {border-radius:10px;font-size:12px;min-height:47px}
+.app-shell .app-nav a.active {background:#E9E5DF;color:var(--ink)}
+.app-shell .workspace-header {min-height:72px;background:#fffdface;border-bottom:1px solid var(--line)}
+.app-shell #workspace-main {max-width:1130px;margin:0 auto;padding:35px 36px 70px}
+.app-shell .workspace-intro {min-height:0;margin-bottom:25px}
+.app-shell .workspace-intro::before {opacity:.28}
+.app-shell .workspace-intro h1 {font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:clamp(28px,3vw,39px);font-weight:730;letter-spacing:-.045em;line-height:1.15}
+.app-shell .workspace-intro p {font-size:14px;line-height:1.5;color:var(--muted)}
+.app-shell .workspace {display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:20px;align-items:start}
+.app-shell .processing-column,.app-shell .work-area {min-width:0}
+.app-shell .source-panel {display:block;width:100%}
+.app-shell .source-panel>summary {font-size:13px;color:var(--muted);padding:0 0 9px}
+.app-shell .upload-panel,.app-shell .results-panel,.app-shell .progress-panel {
+  position:static;background:var(--white);border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 22px #292a2c08
+}
+.app-shell .upload-panel,.app-shell .results-panel {padding:20px}
+.app-shell #upload-form {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.app-shell #drop,.app-shell .video-preview,.app-shell .verification-choice,.app-shell .advanced,.app-shell #start {grid-column:1/-1}
+.app-shell #drop {min-height:124px;margin:0;padding:14px;border:1px dashed #b9b3ab;border-radius:12px;background:#faf8f5;overflow-wrap:anywhere}
+.app-shell #drop strong {font-size:14px}
+.app-shell .upload-icon {width:34px;height:34px;margin:0 0 8px}
+.app-shell .verification-choice,.app-shell .options,.app-shell .theme-label,.app-shell .advanced {margin:0;min-width:0}
+.app-shell .advanced>summary,.app-shell .transcript-diagnostics>summary {cursor:pointer;color:var(--muted);padding:8px 0;font-size:13px}
+.app-shell .advanced[open]>:not(summary) {margin-top:10px}
+.app-shell .verification-choice select,.app-shell .options select,.app-shell .theme-label select {width:100%;min-height:43px;border-radius:8px;background:#fff}
+.app-shell .verification-choice p {margin:6px 0 0;font-size:12px}
+.app-shell #start {min-height:44px;border-radius:10px;margin-top:0}
+.app-shell .video-preview {margin:0;padding:0 12px 10px;background:var(--paper);border-radius:10px}
+.app-shell .video-preview video {display:inline-block;width:min(100%,160px);max-height:90px;margin:0;vertical-align:middle}
+.app-shell .video-preview .file-metadata {display:inline-block;margin:8px;font-size:12px;overflow-wrap:anywhere}
+.app-shell .progress-panel,.app-shell #error {margin-top:14px}
+.app-shell .progress-heading .workflow {flex:1 1 100%;grid-template-columns:repeat(3,minmax(0,1fr))}
+.app-shell .workflow li {transition:border-color .2s,color .2s}
+.app-shell .results-heading {margin:0 0 14px;font-size:22px}
+.app-shell #results .result-tabs {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:4px;border-bottom:1px solid var(--line);padding-bottom:5px}
+.app-shell #results .result-tabs button {width:100%;min-width:0;min-height:42px;padding:8px 3px;font-size:13px;white-space:normal;overflow-wrap:anywhere;border:0;border-radius:8px}
+.app-shell #results .result-tabs button[aria-selected=true] {background:var(--accent-soft);color:var(--ink);font-weight:700}
+.app-shell .result-tabs .additional-results {grid-column:1/-1;margin-left:0}
+.app-shell .results-empty {min-height:140px;display:grid;place-items:center;text-align:center;padding:22px 14px;margin:0;color:var(--muted);font-size:14px}
+.app-shell .result-section {padding:16px 0 0;min-width:0;overflow-wrap:anywhere}
+.app-shell .result-section .section-top,.app-shell .result-section .transcript-tools {flex-wrap:wrap;gap:8px}
+.app-shell .draft-preview img {max-width:100%}
+.app-shell .draft-thumbnails {display:flex;gap:6px;overflow-x:auto;padding:6px;margin-top:8px}
+.app-shell .draft-thumbnails button {flex:0 0 80px;display:grid;gap:3px;padding:3px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:5px}
+.app-shell .draft-thumbnails button[aria-current=true] {border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+@media (max-width:840px) {
+  .app-shell .workspace {grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:1050px) {
+  .approved-landing .hero {min-height:610px}
+  .approved-landing .hero-photo {background-position:60% center}
+  .approved-landing .hero h1 {font-size:clamp(43px,5.8vw,65px)}
+  .approved-landing .features-section {grid-template-columns:1fr}
+  .approved-landing .features-section .section-heading {margin:0;text-align:center}
+}
+@media (max-width:680px) {
+  .approved-landing .site-header {min-height:65px;margin:0;border-radius:0;padding:0 18px}
+  .approved-landing .site-header .header-end .button {display:none}
+  .approved-landing .site-nav {background:var(--white)}
+  .approved-landing .hero {min-height:680px;margin-top:-65px;padding:125px 0 300px;align-items:flex-start}
+  .approved-landing .hero-photo {background-image:linear-gradient(180deg,#F8F5F0 0%,#F8F5F0e8 38%,#F8F5F000 64%),url('/static/campus-hero.webp');background-position:63% bottom}
+  .approved-landing .hero-content {padding-inline:24px}
+  .approved-landing .hero-copy {padding:0;max-width:100%}
+  .approved-landing .hero h1 {font-size:clamp(39px,10vw,58px)}
+  .approved-landing .hero-description {font-size:14px;max-width:360px}
+  .approved-landing .hero-waves {height:95px;bottom:-30px}
+  .approved-landing .process-section {padding-top:42px;padding-bottom:50px}
+  .approved-landing .process-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 12px}
+  .approved-landing .process-grid li:nth-child(2)::after {content:none}
+  .approved-landing .process-grid li:not(:last-child)::after {right:-13px}
+  .approved-landing .feature-grid {grid-template-columns:1fr}
+  .approved-landing .feature {min-height:135px}
+  .approved-landing .saved-demo {grid-template-columns:1fr;gap:24px;padding-block:45px}
+  .approved-landing .closing-section {margin:15px 18px 35px;min-height:335px;padding:28px 22px;background:linear-gradient(180deg,#F5F0EA 0%,#F5F0EAF2 40%,#F5F0EA00 82%),url('/static/campus-hero.webp') 66% center / cover}
+  .approved-landing .closing-section h2 {font-size:26px}
+  .app-shell .app-sidebar {width:100%}
+  .app-shell .app-body {margin-left:0}
+  .app-shell #workspace-main {padding:20px 16px 50px}
+  .app-shell .upload-panel {padding:20px}
+  .app-shell #upload-form {grid-template-columns:1fr}
+  .app-shell .theme-label {grid-column:1}
+  .app-shell .workspace-header {min-height:59px}
+  .app-shell .results-panel {padding:16px}
+}
+@media (prefers-reduced-motion:no-preference) {
+  html[data-motion=on] .approved-landing .hero-photo {animation:campus-light 24s ease-in-out infinite alternate}
+  html[data-motion=on] .approved-landing .hero-waves {animation:campus-wave 20s ease-in-out infinite alternate}
+  html[data-motion=on] .approved-landing .hero-copy {animation:campus-enter .7s ease-out both}
+  html[data-motion=on] .approved-landing .studio-visible {animation:campus-enter .55s ease-out both}
+  @keyframes campus-light {to{filter:brightness(1.045);transform:scale(1.015)}}
+  @keyframes campus-wave {to{transform:translateX(2.2%);opacity:.8}}
+  @keyframes campus-enter {from{opacity:.4;transform:translateY(12px)}to{opacity:1;transform:none}}
+}
+@media (prefers-reduced-motion:reduce) {
+  html {scroll-behavior:auto}
+  .approved-landing .hero-photo,.approved-landing .hero-waves,.approved-landing .hero-copy,.approved-landing .studio-visible {animation:none!important;transition:none!important}
+}

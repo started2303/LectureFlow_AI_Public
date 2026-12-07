@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "LectureFlow AI",
+  "version": "2.0.5",
+  "minimum_chrome_version": "116",
+  "description": "Local lecture notes and presentations in the Chrome side panel.",
+  "permissions": [
+    "sidePanel",
+    "storage",
+    "activeTab",
+    "tabCapture",
+    "offscreen",
+    "downloads",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "LectureFlow AI"
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob:; connect-src http: https:; object-src 'none'"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA09Uu+YCAaEq00Ft1d5ALW/s4HJ5Ow/ZPgTmZZys+zCXt8glkqzjVlh83q9VkdC5nWOjiDmZYvuBeV1pfdqXOYISTt/lcw0TQUs4SfDMYgjwCaqaXP9OpfXKKtjQx2wIZAiuL8orA5fxW+J9QwjJ0B9+nWWy1laHPNyBVMuCwdpPHg5bbnyy0QVFX/iTK+dR3b4aeH0Ksu1to5/BHvl7P0n7UiyEUkapx8pkgl5blvUVnvjokjoo+m6oUmeiVAtNRN440hwWPaR9046vaHTmvK0KVNvFSe+ksY9ZONwiH9CRtvHtBBg3NhAPGK8gzTVjvdeoEXE9qcRnTEoMXhWTHZQIDAQAB",
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ]
+}

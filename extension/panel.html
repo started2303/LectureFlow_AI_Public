@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="kk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LectureFlow AI</title><link rel="stylesheet" href="panel.css"></head>
+<body>
+<main>
+  <h1 id="title">Откройте образовательную страницу</h1>
+  <p id="detection">Проверяем доступность урока…</p>
+  <p id="connection" role="status" aria-live="polite"></p>
+  <button id="grant" class="quiet" hidden>Разрешить доступ к этому сайту</button>
+  <form id="site-access" hidden>
+    <label for="site-address">Вставьте адрес открытой страницы</label>
+    <input id="site-address" type="url" placeholder="https://…" required>
+    <button type="submit">Запросить разрешение</button>
+  </form>
+  <select id="sources" aria-label="Источник видео" hidden></select>
+  <button id="generate" class="primary" disabled>Конспект пен презентация жасау</button>
+  <button id="from-captions" class="quiet" hidden>Использовать дорожку субтитров</button>
+  <button id="from-video" class="quiet" hidden>Обработать видео</button>
+  <section id="capture" hidden>
+    <h2>Запись звука вкладки</h2>
+    <p>Начните запись, затем запустите видео с начала. Запись идёт в реальном времени.</p>
+    <p id="capture-limits"></p>
+    <label><input id="consent" type="checkbox"> У меня есть право обработать этот материал. Разрешаю запись звука только выбранной вкладки.</label>
+    <button id="record" disabled>Начать запись вкладки</button>
+  </section>
+  <section id="transfer" hidden><p id="transfer-label" role="status"></p><button id="stop">Завершить запись и обработать</button><button id="upload">Повторить отправку</button><button id="discard" class="quiet">Удалить запись</button></section>
+  <p id="message" role="alert"></p>
+  <section id="job" hidden>
+    <p id="stage" role="status" aria-live="polite"></p>
+    <p id="job-error"></p>
+    <p id="badge" hidden></p>
+    <nav aria-label="Результаты"><button data-tab="transcript" aria-pressed="true">Транскрипт</button><button data-tab="notes" aria-pressed="false">Конспект</button><button data-tab="slides" aria-pressed="false">Презентация</button></nav>
+    <div id="slide-gallery" hidden>
+      <button id="slide-previous" aria-label="Предыдущий слайд">‹</button>
+      <span id="slide-count" aria-live="polite"></span>
+      <button id="slide-next" aria-label="Следующий слайд">›</button>
+      <img id="slide-image" alt="" hidden>
+    </div>
+    <div id="transcript" class="result"></div><div id="notes" class="result" hidden></div><div id="slides" class="result" hidden></div>
+    <div class="downloads" hidden><button data-kind="pptx">↓ PPTX</button><button data-kind="pdf">↓ PDF</button><button data-kind="docx">↓ DOCX</button></div>
+  </section>
+  <small id="attribution"></small>
+</main><script type="module" src="panel.js"></script></body></html>

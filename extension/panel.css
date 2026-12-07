@@ -1,0 +1,64 @@
+:root {
+  color-scheme: light;
+  font: 14px/1.5 system-ui, sans-serif;
+  color: #30332f;
+  background: #f8f4eb;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { padding: 20px; }
+h1 {
+  font-size: 22px;
+  line-height: 1.25;
+  margin: 0 0 12px;
+  overflow-wrap: anywhere;
+}
+h2 { font-size: 16px; }
+p { margin: 8px 0; overflow-wrap: anywhere; }
+p:empty, small:empty, [hidden] { display: none !important; }
+button, select, input[type=url] {
+  font: inherit;
+  color: inherit;
+  background: #fffcf5;
+  border: 1px solid #d4cebf;
+  border-radius: 9px;
+  padding: 8px 11px;
+}
+button { cursor: pointer; }
+button:hover { background: #eee9dc; }
+button:disabled { opacity: .6; cursor: wait; }
+:focus-visible { outline: 2px solid #687c57; outline-offset: 2px; }
+.primary {
+  width: 100%;
+  background: #30332f;
+  color: #fff8e7;
+  font-weight: 600;
+  margin: 4px 0 8px;
+}
+.primary:hover { background: #474d43; }
+.quiet { background: transparent; }
+select, #site-address { width: 100%; margin: 0 0 8px; }
+#site-access { margin: 8px 0; }
+label { display: block; margin: 8px 0; }
+input { accent-color: #51624b; }
+#connection, #message, #job-error { color: #934b37; }
+#capture, #transfer { padding: 10px 0; }
+#transfer button { margin: 3px 0; }
+#stage { font-weight: 600; }
+#badge { font-size: 11px; color: #78642d; }
+nav {
+  display: flex;
+  gap: 4px;
+  border-bottom: 1px solid #e2ddd0;
+  padding-bottom: 6px;
+}
+nav button { padding: 6px 8px; flex: 1; border: 0; background: none; }
+nav [aria-pressed=true] { background: #ebe5d7; font-weight: 600; }
+.result { max-height: 390px; overflow: auto; padding: 10px 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.slide { border: 1px solid #ddd6c7; border-radius: 9px; padding: 10px; margin: 6px 0; }
+.slide h3 { font-size: 15px; margin: 0; }
+.downloads { display: flex; gap: 6px; margin: 8px 0; }
+.downloads button { flex: 1; padding: 6px 4px; }
+#attribution { display: block; margin-top: 10px; color: #686861; font-size: 11px; }
+#slide-image { display:block; width:100%; height:auto; }
+#slide-image[hidden] { display:none; }
